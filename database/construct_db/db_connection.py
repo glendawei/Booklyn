@@ -3,11 +3,11 @@ from psycopg2.extras import execute_values
 
 # 修改成你的連線資料
 DB_CONFIG = {
-    'dbname': 'booksdb',
+    'dbname': 'booklyn',
     'user': 'postgres',
-    'password': 'pass',
+    'password': 'postgres',
     'host': 'localhost',
-    'port': 5434  # 你的 Docker 是 5434
+    'port': 5433  # 你的 Docker 是 5433
 }
 
 def get_connection():
